@@ -299,6 +299,7 @@ const Projects = () => {
                 const hiddenRepos = [
                     "rahul-portfolio",
                     "rahul-codehub",
+                    "spotter-freight-rate-prediction",
                 ];
 
                 // Filter hidden repositories
